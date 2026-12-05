@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    color-scheme: light;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: "Manrope", "Inter", system-ui, sans-serif;
+  }
+
+  body {
+    background-color: #f7f8fc;
+    color: #172033;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+}
+
+.saas-card {
+  background-color: #ffffff;
+  border: 1px solid #e8eaf0;
+  box-shadow:
+    0 1px 2px rgba(16, 24, 40, 0.04),
+    0 4px 16px rgba(16, 24, 40, 0.03);
+}
+
+.saas-surface-subtle {
+  background-color: #f9fafd;
+  border: 1px solid #e8eaf0;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f7f8fc;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d0d5dd;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #98a2b3;
+}

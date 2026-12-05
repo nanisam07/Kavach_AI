@@ -1,0 +1,218 @@
+[
+  {
+    "id": "SCAM-001",
+    "title": "Bank KYC Expiry & Account Block Scam",
+    "category": "Bank KYC Scam",
+    "pattern_text": "Dear customer, your bank account will be blocked today due to incomplete KYC. Verify your KYC immediately using the link or your netbanking access will be suspended.",
+    "keywords": ["bank", "account", "blocked", "kyc", "verify", "immediately", "suspended"],
+    "description": "Threatens imminent bank account freezing to coerce the victim into submitting sensitive KYC credentials or clicking a fraudulent verification link.",
+    "typical_channel": "SMS / WhatsApp"
+  },
+  {
+    "id": "SCAM-002",
+    "title": "PAN & Aadhaar KYC Update Phishing",
+    "category": "Bank KYC Scam",
+    "pattern_text": "Urgent bank alert: Your PAN card and Aadhaar KYC update is pending. Update your KYC details within 24 hours to avoid account freeze and transaction hold.",
+    "keywords": ["bank", "pan", "aadhaar", "kyc", "update", "pending", "freeze", "urgent"],
+    "description": "Uses regulatory KYC compliance jargon to harvest PAN, Aadhaar, and banking credentials.",
+    "typical_channel": "SMS"
+  },
+  {
+    "id": "SCAM-003",
+    "title": "Electricity Disconnection Tonight Threat",
+    "category": "Electricity Disconnection Scam",
+    "pattern_text": "Dear consumer, your electricity connection will be disconnected tonight at 9:30 PM because your previous month power bill was not updated. Pay immediately and call our electricity officer.",
+    "keywords": ["electricity", "connection", "disconnected", "tonight", "bill", "pay", "immediately"],
+    "description": "Creates panic over sudden power cutoffs to pressure victims into paying a fake bill or calling a scammer posing as a utility officer.",
+    "typical_channel": "SMS / WhatsApp"
+  },
+  {
+    "id": "SCAM-004",
+    "title": "Power Utility Meter Suspension Notice",
+    "category": "Electricity Disconnection Scam",
+    "pattern_text": "Electricity Board Notice: Your power meter will be deactivated today due to unpaid arrears. Clear your electricity bill right now via UPI to prevent disconnection.",
+    "keywords": ["electricity", "power", "meter", "deactivated", "disconnection", "bill", "upi", "today"],
+    "description": "Impersonates a local electricity board demanding immediate digital payment to stop meter deactivation.",
+    "typical_channel": "SMS"
+  },
+  {
+    "id": "SCAM-005",
+    "title": "Parcel On Hold Delivery Fee Scam",
+    "category": "Fake Parcel Delivery",
+    "pattern_text": "Your parcel is on hold at the warehouse due to an incomplete address or unpaid customs charge. Pay a small delivery fee to reschedule your package delivery.",
+    "keywords": ["parcel", "hold", "delivery", "fee", "pay", "package", "warehouse", "customs"],
+    "description": "Claims a package cannot be delivered until a small re-delivery or customs fee is paid via a phishing checkout page.",
+    "typical_channel": "SMS / Email"
+  },
+  {
+    "id": "SCAM-006",
+    "title": "Courier Tracking Redelivery Phishing",
+    "category": "Fake Parcel Delivery",
+    "pattern_text": "Courier Alert: Attempted delivery of your shipment failed today. Confirm your address and pay the redelivery charge within 12 hours or your parcel will be returned.",
+    "keywords": ["courier", "delivery", "shipment", "parcel", "pay", "address", "returned"],
+    "description": "Mimics logistics notifications to steal card details under the guise of a minor redelivery fee.",
+    "typical_channel": "SMS"
+  },
+  {
+    "id": "SCAM-007",
+    "title": "Lottery Winner Processing Fee Scam",
+    "category": "Lottery Scam",
+    "pattern_text": "Congratulations! You won a lottery prize of Rs. 25,00,000 in our lucky draw. Pay a refundable processing fee and tax charge to receive your prize money.",
+    "keywords": ["congratulations", "won", "lottery", "prize", "processing", "fee", "pay", "receive"],
+    "description": "Lures victims with unexpected windfall winnings and demands advance processing or clearance fees.",
+    "typical_channel": "WhatsApp / Email / SMS"
+  },
+  {
+    "id": "SCAM-008",
+    "title": "International Lucky Draw Jackpot Scam",
+    "category": "Lottery Scam",
+    "pattern_text": "Lucky winner notification: Your mobile number has been selected for an international jackpot reward. Claim your prize today by paying the clearance fee and sharing your bank details.",
+    "keywords": ["winner", "selected", "jackpot", "reward", "claim", "prize", "fee", "bank"],
+    "description": "Promises a large cash reward tied to a random phone draw to extract advance fees and bank account information.",
+    "typical_channel": "WhatsApp / Email"
+  },
+  {
+    "id": "SCAM-009",
+    "title": "Work From Home High-Pay Task Scam",
+    "category": "Fake Job Offer",
+    "pattern_text": "Part-time work from home job offer: Earn Rs. 3,000 to Rs. 8,000 daily by liking videos or reviewing products. No experience needed. Pay a registration deposit to unlock VIP tasks.",
+    "keywords": ["job", "offer", "work", "home", "earn", "daily", "registration", "deposit"],
+    "description": "Attracts job seekers with unrealistic daily earnings for simple online tasks before demanding prepaid deposits.",
+    "typical_channel": "WhatsApp / Telegram"
+  },
+  {
+    "id": "SCAM-010",
+    "title": "Fake Corporate Recruitment Fee Scam",
+    "category": "Fake Job Offer",
+    "pattern_text": "Congratulations, your resume is shortlisted for an urgent MNC job opening with high salary. Pay a refundable interview verification and laptop security fee to confirm your joining letter.",
+    "keywords": ["shortlisted", "job", "salary", "pay", "refundable", "security", "fee", "joining"],
+    "description": "Exploits employment aspirations by fabricating job offers from well-known companies and charging fake onboarding fees.",
+    "typical_channel": "Email / WhatsApp"
+  },
+  {
+    "id": "SCAM-011",
+    "title": "Government Cash Subsidy Relief Scam",
+    "category": "Government Subsidy Scam",
+    "pattern_text": "Government scheme alert: You are eligible for a direct Rs. 15,000 citizen subsidy relief fund. Submit your Aadhaar number, bank account, and OTP to claim your government benefit today.",
+    "keywords": ["government", "scheme", "subsidy", "benefit", "aadhaar", "bank", "otp", "claim"],
+    "description": "Impersonates public welfare programs to harvest identity documents, bank details, and OTPs.",
+    "typical_channel": "WhatsApp / SMS"
+  },
+  {
+    "id": "SCAM-012",
+    "title": "Free Solar & Farmer Grant Registration Scam",
+    "category": "Government Subsidy Scam",
+    "pattern_text": "Ministry grant notification: Apply now for 90% government subsidy approval before slots close. Pay the portal application fee to receive instant subsidy transfer.",
+    "keywords": ["ministry", "grant", "government", "subsidy", "fee", "pay", "transfer", "apply"],
+    "description": "Uses official-sounding ministry grant claims and scarcity pressure to collect fraudulent portal registration fees.",
+    "typical_channel": "SMS / Social Media"
+  },
+  {
+    "id": "SCAM-013",
+    "title": "UPI Collect Request Cashback Scam",
+    "category": "UPI Scam",
+    "pattern_text": "You have received a cashback reward of Rs. 2,500 on your UPI account. Open your UPI app, accept the collect request, and enter your UPI PIN to receive the money.",
+    "keywords": ["upi", "cashback", "reward", "collect", "request", "pin", "receive", "money"],
+    "description": "Tricks victims into approving a UPI collect request and entering their PIN under the false belief that it is required to receive funds.",
+    "typical_channel": "Phone Call / WhatsApp"
+  },
+  {
+    "id": "SCAM-014",
+    "title": "QR Code Payment Refund Trap",
+    "category": "UPI Scam",
+    "pattern_text": "Scan this QR code in Google Pay, PhonePe, or Paytm and enter your UPI PIN to receive your buyer refund or marketplace payment immediately.",
+    "keywords": ["scan", "qr", "upi", "pin", "refund", "payment", "paytm", "phonepe"],
+    "description": "Uses fake QR codes in online marketplace transactions to debit money instead of crediting a refund.",
+    "typical_channel": "WhatsApp / Marketplace Chat"
+  },
+  {
+    "id": "SCAM-015",
+    "title": "Digital Wallet & SIM Suspension Scam",
+    "category": "Account Suspension Scam",
+    "pattern_text": "Security warning: Your mobile SIM and digital wallet account will be deactivated within 2 hours due to unusual login activity. Verify your identity immediately to stop suspension.",
+    "keywords": ["sim", "wallet", "account", "deactivated", "suspension", "verify", "immediately", "warning"],
+    "description": "Induces panic about losing phone service or wallet access to push victims into sharing verification codes.",
+    "typical_channel": "SMS"
+  },
+  {
+    "id": "SCAM-016",
+    "title": "Social Media & Email Account Closure Alert",
+    "category": "Account Suspension Scam",
+    "pattern_text": "Final notice: Your account has violated policy guidelines and will be permanently suspended in 24 hours. Appeal immediately by logging in through the verification portal.",
+    "keywords": ["final", "notice", "account", "suspended", "appeal", "immediately", "verification"],
+    "description": "Threatens permanent account termination to lure users into entering login credentials on a fake appeal page.",
+    "typical_channel": "Email / Direct Message"
+  },
+  {
+    "id": "SCAM-017",
+    "title": "Fake Bank Customer Care Helpline Scam",
+    "category": "Fake Customer Support",
+    "pattern_text": "Customer care executive speaking: Your refund is stuck in processing. Download AnyDesk or TeamViewer remote support app and share the 9-digit screen code to resolve your issue.",
+    "keywords": ["customer", "care", "support", "refund", "anydesk", "teamviewer", "screen", "code"],
+    "description": "Poses as helpline staff and persuades victims to install remote desktop apps so attackers can hijack banking sessions.",
+    "typical_channel": "Phone Call / Search Engine Fake Helpline"
+  },
+  {
+    "id": "SCAM-018",
+    "title": "Fake E-Commerce Order Cancellation Support",
+    "category": "Fake Customer Support",
+    "pattern_text": "Hello from official customer support. To process your cancelled order refund, please confirm your debit card number, CVV, and the OTP sent to your phone.",
+    "keywords": ["customer", "support", "refund", "order", "card", "cvv", "otp", "confirm"],
+    "description": "Impersonates e-commerce support representatives to steal card details and one-time passwords during refund calls.",
+    "typical_channel": "Phone Call / WhatsApp"
+  },
+  {
+    "id": "SCAM-019",
+    "title": "Instant Pre-Approved Loan Processing Fee Scam",
+    "category": "Loan Approval Scam",
+    "pattern_text": "Good news! Your instant personal loan of Rs. 5,00,000 is pre-approved at 2% low interest with no credit check. Pay an insurance and agreement fee now for instant disbursal.",
+    "keywords": ["loan", "approved", "pre-approved", "interest", "pay", "fee", "instant", "disbursal"],
+    "description": "Targets borrowers with guaranteed low-interest loans without credit checks and steals upfront processing or insurance fees.",
+    "typical_channel": "SMS / WhatsApp"
+  },
+  {
+    "id": "SCAM-020",
+    "title": "App Loan Approval & Harassment Extortion Trap",
+    "category": "Loan Approval Scam",
+    "pattern_text": "Fast loan approved in 5 minutes! Install our APK loan app and grant contact permissions to receive instant cash directly in your bank account.",
+    "keywords": ["loan", "approved", "install", "apk", "cash", "bank", "account", "instant"],
+    "description": "Pushes malicious loan apps that harvest contacts and gallery data for subsequent extortion.",
+    "typical_channel": "SMS / Social Media Ad"
+  },
+  {
+    "id": "SCAM-021",
+    "title": "Shortened URL Banking Login Phishing Link",
+    "category": "Phishing Link",
+    "pattern_text": "Alert: Unusual transaction detected on your card. Click the secure link http://bit.ly/verify-secure-bank immediately to cancel the charge and sign in to your account.",
+    "keywords": ["alert", "transaction", "card", "click", "link", "verify", "sign", "account"],
+    "description": "Embeds deceptive or shortened links directing users to lookalike banking login pages.",
+    "typical_channel": "SMS / Email"
+  },
+  {
+    "id": "SCAM-022",
+    "title": "Tax Refund Verification Phishing Link",
+    "category": "Phishing Link",
+    "pattern_text": "Your income tax refund of Rs. 18,450 has been approved. Click the verification link below and enter your online banking password and card details to claim your refund.",
+    "keywords": ["tax", "refund", "approved", "click", "link", "password", "card", "claim"],
+    "description": "Uses tax refund bait with an embedded hyperlink to harvest banking credentials.",
+    "typical_channel": "Email / SMS"
+  },
+  {
+    "id": "SCAM-023",
+    "title": "Police & Cyber Cell Digital Arrest Impersonation",
+    "category": "Impersonation Scam",
+    "pattern_text": "Urgent notice from Cyber Crime Police Cell: Your Aadhaar and phone number are linked to a money laundering parcel case. Stay on video call or an arrest warrant will be issued today unless you transfer a verification deposit.",
+    "keywords": ["cyber", "police", "aadhaar", "arrest", "warrant", "case", "transfer", "deposit"],
+    "description": "Impersonates law enforcement officers to intimidate victims with fake warrants and coerce emergency bank transfers.",
+    "typical_channel": "Phone Call / Video Call / WhatsApp"
+  },
+  {
+    "id": "SCAM-024",
+    "title": "Executive / Boss Urgent Gift Card Impersonation",
+    "category": "Impersonation Scam",
+    "pattern_text": "Hi, this is your director speaking from a new number. I am stuck in a meeting and need you to urgently purchase digital gift cards or transfer funds immediately. Keep this confidential.",
+    "keywords": ["director", "new", "number", "urgently", "gift", "transfer", "immediately", "confidential"],
+    "description": "Impersonates an organization leader or trusted contact to demand urgent, confidential money transfers or gift card codes.",
+    "typical_channel": "WhatsApp / Email"
+  }
+]
